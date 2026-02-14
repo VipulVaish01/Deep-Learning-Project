@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+*.h5
+*.pt
+*.pth
+
+# Dataset
+Dataset/
+dataset/
+
+# Code
+code/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
